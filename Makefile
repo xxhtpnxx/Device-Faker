@@ -19,8 +19,9 @@ DeviceFaker_LOGOS_DEFAULT_GENERATOR = internal
 
 BUNDLE_NAME = DeviceFakerPrefs
 DeviceFakerPrefs_FILES = Preferences/DFRootListController.m
+DeviceFakerPrefs_INFOPLIST = Preferences/Info.plist
 DeviceFakerPrefs_FRAMEWORKS = UIKit
-DeviceFakerPrefs_LDFLAGS = -Wl,-undefined,dynamic_lookup
+DeviceFakerPrefs_PRIVATE_FRAMEWORKS = Preferences
 DeviceFakerPrefs_INSTALL_PATH = /Library/PreferenceBundles
 DeviceFakerPrefs_CFLAGS = -fobjc-arc
 
