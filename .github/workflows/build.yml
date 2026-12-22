@@ -1,1 +1,45 @@
+name: Device Faker Build
 
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Setup Theos
+        uses: huami1314/theos-action@main
+
+      - name: Build Rootless
+        run: |
+          make clean
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
+
+      - name: Save Rootless package
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeviceFaker-Rootless
+          path: packages/*.deb
+          if-no-files-found: error
+
+      - name: Build RootHide
+        run: |
+          make clean
+          make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide
+
+      - name: Save RootHide package
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeviceFaker-Roothide
+          path: packages/*.deb
+          if-no-files-found: error
