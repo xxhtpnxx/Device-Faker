@@ -6,4 +6,4 @@ Description: On-device profile preview and diagnostic starter app. Does not spoo
 Maintainer: Local Build
 Author: Local Build
 Section: Tweaks
-Depends: firmware (>= 15.0)
+Depends: firmware (>= 15.0), preferenceloader

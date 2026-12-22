@@ -1,0 +1,7 @@
+{
+    entry = {
+        bundle = DeviceFakerPrefs;
+        cell = PSLinkCell;
+        name = "Device Faker";
+    };
+}
