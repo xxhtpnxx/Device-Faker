@@ -1,0 +1,9 @@
+Package: com.example.devicefaker
+Name: Device Faker (Profile Lab)
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: On-device profile preview and diagnostic starter app. Does not spoof system identity.
+Maintainer: Local Build
+Author: Local Build
+Section: Tweaks
+Depends: firmware (>= 15.0)
